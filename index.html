@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First JavaScript Page</title>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+                margin: 0;
+                padding: 20px;
+            }
+
+            .container {
+                background-color: white;
+                padding: 20px;
+                max-width: 500px;
+                margin: auto;
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            }
+
+            .form-group {
+                margin-bottom: 15px;
+            }
+
+            label {
+                display: block;
+                margin-bottom: 5px;
+                font-weight: bold;
+            }
+
+            select, input {
+                width: 100%;
+                padding: 6px;
+                box-sizing: border-box;
+
+            }
+            button {
+                margin-top: 10px;
+                padding: 6px 12px;
+                cursor: pointer;
+            }
+
+            .book-btn {
+                background-color: #2e7d32;
+                color: white;
+                border: none;
+                border-radius: 4px;
+            }
+
+            .clear-btn {
+                background-color: #c62828;
+                color: white;
+                border: none;
+                border-radius: 4px;
+            }
+
+            .delete-btn {
+                background-color: #e53935;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                margin-left: 10px;
+                padding: 4px 8px;
+            }
+
+            li {
+                margin-bottom: 10px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="container">
+        <h1>Boardroom Booking App</h1>
+        </div class="form-group">
+
+        <label>Choose Room:</label>
+        <select id="room">
+            <option value="Boardroom A">Boardroom A</option>
+            <option value="Boardroom B">Boardroom B</option>
+        </select>
+        </div>
+
+        <div class = "form-group">
+            <label>Your Name:</label>
+            <input type="text" id="username">
+        </div>
+        
+        <div class="form-group">
+        <label>Choose Date:</label>
+        <input type="date" id="date">
+        </div>
+        
+        <div class="form-group">
+        <label>Choose Time:</label>
+        <input type="time" id="time">
+        </div>
+        
+        <button id="bookBtn" class="book-btn">Book Room</button>
+        <button id="clearBtn" class="clear-btn">Clear All Bookings</button>
+        
+        <p id="result"></p>
+
+        <h3>Bookings:</h3>
+        <ul id="bookingList"></ul>
+    </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
